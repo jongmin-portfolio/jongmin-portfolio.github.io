@@ -21,13 +21,15 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Jost:wght@200..800&family=Montserrat:wght@300;400;600&display=swap" />
   <link rel="stylesheet" href="style.css?v=80" />
 <style>
-.mconcept{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:0 0 72px}
+.mconcept{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:0}
 .mconcept__item{padding:36px 0 32px;border-bottom:1px solid var(--line)}
 .mconcept__no{display:block;margin-bottom:14px;font-family:"Jost",sans-serif;font-size:13px;letter-spacing:.16em;color:var(--num)}
 .mconcept h3{margin:0;font-family:"Jost",sans-serif;font-size:clamp(22px,2vw,28px);font-weight:400;letter-spacing:.01em;color:var(--ink)}
 .mconcept__sub{margin:6px 0 18px;font-family:"Jost",sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#C48FA6}
 .mconcept__txt{margin:0;font-size:15px;line-height:1.85;color:#3d3a36;word-break:keep-all}
-@media (max-width:760px){.mconcept{grid-template-columns:1fr;margin-bottom:48px}.mconcept__item{padding:28px 0 24px}}
+.swatches--7{grid-template-columns:repeat(7,minmax(0,1fr))!important;margin-bottom:24px}
+.mude-kit .brandkit__lead{font-family:"Jost",sans-serif;font-size:clamp(20px,1.8vw,26px)}
+@media (max-width:760px){.swatches--7{grid-template-columns:repeat(4,minmax(0,1fr))!important}.mconcept{grid-template-columns:1fr}.mconcept__item{padding:28px 0 24px}}
 </style>
 </head>
 <body>
@@ -995,6 +997,10 @@
         <div class="mconcept__item"><span class="mconcept__no">02</span><h3>Matte Lip</h3><p class="mconcept__sub">Soft & Delicate</p><p class="mconcept__txt">매트 립의 보송한 질감과 부드러운 발색을 반투명 프로스트 바디와 무광 캡으로 시각화했습니다. 글로시 라인과 동일한 조형적 아이덴티티를 유지하면서 소재의 차이로 제품의 특성을 구분했습니다.</p></div>
         <div class="mconcept__item"><span class="mconcept__no">03</span><h3>Cream Blusher</h3><p class="mconcept__sub">Melting & Rounded</p><p class="mconcept__txt">크림 제형의 부드러운 사용감을 볼륨감 있는 캡슐 형태로 표현했습니다. 반투명 캡을 통해 내용물의 컬러가 은은하게 드러나도록 설계하고 무광 핑크 바디를 적용하여 립 제품과의 디자인 연계성을 강화했습니다.</p></div>
         <div class="mconcept__item"><span class="mconcept__no">04</span><h3>Brand Design System</h3><p class="mconcept__sub">Consistency & Expandability</p><p class="mconcept__txt">공통된 조형 언어와 컬러 시스템을 기반으로 제품 간 시각적 통일성을 확보했습니다. 제형별 소재 차별화를 통해 각 제품의 개성을 유지하면서 향후 신규 카테고리와 컬러 라인업 확장까지 고려한 패키지 디자인 시스템을 제안했습니다.</p></div>
+      </section>
+      <section class="brandkit mude-kit">
+        <div class="brandkit__story"><p class="brandkit__label">COLOR SYSTEM</p><p class="brandkit__lead">Soft Pink · Diverse Mood</p></div>
+        <div class="brandkit__colors"><ul class="swatches swatches--7"><li><span class="swatch" style="--c:#F5D6DD"></span><strong>#F5D6DD</strong><span>R245 G214 B221</span></li><li><span class="swatch" style="--c:#E5A4B0"></span><strong>#E5A4B0</strong><span>R229 G164 B176</span></li><li><span class="swatch" style="--c:#D58C9C"></span><strong>#D58C9C</strong><span>R213 G140 B156</span></li><li><span class="swatch" style="--c:#F09B89"></span><strong>#F09B89</strong><span>R240 G155 B137</span></li><li><span class="swatch" style="--c:#D96780"></span><strong>#D96780</strong><span>R217 G103 B128</span></li><li><span class="swatch" style="--c:#AC536A"></span><strong>#AC536A</strong><span>R172 G83 B106</span></li><li><span class="swatch" style="--c:#B88AAE"></span><strong>#B88AAE</strong><span>R184 G138 B174</span></li></ul></div>
       </section>
       <div class="chapter__body">
         <div class="chapter__main">

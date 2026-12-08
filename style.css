@@ -821,3 +821,5 @@ body:not(.is-brand-view) .brand-grid .story__sub--vikkot { height: clamp(8px, .8
 
 /* 컬러 칩: 가장 가까운 팬톤 코티드 번호 (2026-12-08) */
 .swatches span.swatch__pms { color: var(--ink); letter-spacing: .05em; }
+/* 이름이 긴 팬톤(Cool Gray 등)은 1pt 작게 한 줄로 (2026-12-08) */
+.swatches span.swatch__pms.is-long { font-size: 10px; letter-spacing: .02em; white-space: nowrap; }

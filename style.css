@@ -425,7 +425,7 @@ body.is-page-view main > :not(.page), body.is-page-view .foot { display: none; }
 .brand { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .brand__no { grid-row: span 2; font-family: "Bodoni Moda", serif; font-size: 20px; color: var(--num); transition: color .3s; }
 .brand__name { font-size: clamp(17px, 1.6vw, 21px); font-weight: 500; letter-spacing: .03em; text-transform: uppercase; transition: transform .35s var(--ease); }
-.brand__name.is-lower { text-transform: none; }
+.brand__name.is-lower { text-transform: none; font-size: clamp(20px, 1.92vw, 25px); line-height: 1.35; } /* 소문자 로고는 대문자보다 작아 보여서 1.2배 */
 .brand__meta { margin-top: 2px; font-size: 13px; color: var(--sub); transition: transform .35s var(--ease); }
 .brand:hover .brand__name, .brand:hover .brand__meta { transform: translateX(8px); }
 .brand:hover .brand__no { color: var(--ink); }

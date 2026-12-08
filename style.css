@@ -818,3 +818,6 @@ body:not(.is-brand-view) .brand-grid .story__sub--vikkot { height: clamp(8px, .8
 .lb__frame.is-scroll .lb__img { height: auto; object-fit: initial; scale: none; }
 .lb__frame.is-fit .lb__img { object-fit: contain; scale: none; }
 @media (max-width: 760px) { .lb__frame.is-scroll { width: calc(100vw - 24px); height: calc(100vh - 180px); } }
+
+/* 컬러 칩: 가장 가까운 팬톤 코티드 번호 (2026-12-08) */
+.swatches span.swatch__pms { color: var(--ink); letter-spacing: .05em; }

@@ -298,7 +298,7 @@ document.querySelectorAll("[data-gallery]").forEach((btn) => {
       const frame = fig.querySelector(".frame");
       const zoom = document.createElement("button");
       zoom.type = "button";
-      zoom.setAttribute("aria-label", `${frame.querySelector("img").alt} 크게 보기`);
+      zoom.setAttribute("aria-label", document.documentElement.lang === "en" ? `View larger: ${frame.querySelector("img").alt}` : `${frame.querySelector("img").alt} 크게 보기`);
       frame.replaceWith(zoom);
       zoom.append(frame);
       zoom.addEventListener("click", () => openLightbox(lbFigures().indexOf(fig)));
@@ -801,7 +801,7 @@ if (new URLSearchParams(location.search).has("edit")) {
     if (story) {
       story.setAttribute("role", "link");
       story.tabIndex = 0;
-      story.setAttribute("aria-label", `${brandName(ch)} 자세히 보기`);
+      story.setAttribute("aria-label", document.documentElement.lang === "en" ? `View ${brandName(ch)} details` : `${brandName(ch)} 자세히 보기`);
       const open = () => { if (!ch.classList.contains("is-open")) location.hash = ch.id; };
       story.addEventListener("click", (e) => { if (!document.body.classList.contains("is-editing") || !e.target.closest("img")) open(); });
       story.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });

@@ -832,3 +832,11 @@ body:not(.is-brand-view) .brand-grid .story__sub--vikkot { height: clamp(8px, .8
 @media (max-width: 900px) { .lang { margin-left: 18px; } }
 @media (max-width: 420px) { .lang { margin-left: 11px; gap: 4px; font-size: 11px; } }
 @media (max-width: 360px) { .top nav { gap: 8px; font-size: 11px; } .lang { margin-left: 8px; font-size: 10px; } }
+
+/* 이름 표시 (12/22) */
+.top .logo { flex: none; font-size: 13px; font-weight: 600; letter-spacing: .14em; color: var(--ink); white-space: nowrap; }
+.eyebrow__name { display: none; }
+@media (max-width: 640px) {
+  .top .logo { display: none; }
+  .eyebrow__name { display: block; margin-bottom: 8px; color: var(--ink); }
+}
